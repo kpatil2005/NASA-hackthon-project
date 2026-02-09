@@ -77,7 +77,7 @@ const Footer = () => {
         </div>
         <div>
           NASA Space Biology Research Platform © 2024 | Last Updated: <strong>Dec 2024</strong> | 
-          Data from NASA Open Science Data Repository
+          Data from NASA Open Science Data Repository (Public Domain)
         </div>
       </div>
     </footer>
