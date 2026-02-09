@@ -1,3 +1,5 @@
+<img width="1056" height="816" alt="certificate_kalpesh1234567890patilsubhash_2025__n_a_s_a__space__apps__challenge (1)" src="https://github.com/user-attachments/assets/25bb8c05-66b6-405a-9179-5e50cba64334" />
+
 # NASA Space Biology Research Platform
 
 An AI-powered web application for analyzing and visualizing NASA space biology research articles with intelligent summarization, interactive charts, and conversational AI assistance.
